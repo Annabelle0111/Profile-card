@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    gap: 20px;
+    color: #fff;
+    padding: 20px;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+}
+
+.card{
+   padding: 20px;
+   border-radius: 12px;
+   width: 250px;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); 
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.bio{
+    font-size: 16px;
+    margin-top: 10px;
+}
